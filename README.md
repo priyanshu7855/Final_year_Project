@@ -46,7 +46,7 @@ Before running this application, ensure you have:
 ### 1. Clone or Navigate to Project Directory
 
 ```bash
-cd "d:\Codes\Project\Web App"
+git clone "https://github.com/priyanshu7855/Final_year_Project"
 ```
 
 ### 2. Backend Setup
